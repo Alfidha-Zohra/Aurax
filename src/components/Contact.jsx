@@ -195,6 +195,10 @@ const Contact = () => {
             margin-bottom: 2rem;
           }
 
+          .method-item > div:last-child {
+            min-width: 0;
+          }
+
           .method-icon {
             width: 48px;
             height: 48px;
@@ -212,6 +216,9 @@ const Contact = () => {
             font-weight: 500;
             text-decoration: none;
             transition: color 0.3s ease;
+            display: block;
+            word-break: break-all;
+            overflow-wrap: anywhere;
           }
 
           .method-link:hover {
@@ -333,6 +340,12 @@ const Contact = () => {
             }
             .clean-form {
               gap: 2rem;
+            }
+            .method-item {
+              gap: 1rem;
+            }
+            .method-link {
+              font-size: 1rem;
             }
           }
         `}</style>

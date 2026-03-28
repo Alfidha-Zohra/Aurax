@@ -175,6 +175,10 @@ const AboutUs = () => {
             .experience-badge {
               bottom: 20px;
               right: 20px;
+              padding: 1rem 1.5rem;
+            }
+            .exp-number {
+              font-size: 2.5rem;
             }
             .section-title {
               font-size: 2.5rem !important;
@@ -183,6 +187,18 @@ const AboutUs = () => {
           @media (max-width: 600px) {
             .values-grid {
               grid-template-columns: 1fr;
+            }
+            .experience-badge {
+              padding: 0.8rem 1rem;
+              gap: 0.5rem;
+              bottom: 10px;
+              right: 10px;
+            }
+            .exp-number {
+              font-size: 1.8rem;
+            }
+            .exp-text {
+              font-size: 0.7rem;
             }
           }
         `}</style>
