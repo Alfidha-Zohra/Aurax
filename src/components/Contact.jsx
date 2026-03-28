@@ -57,7 +57,7 @@ const Contact = () => {
                 Let's build <br />
                 <span className="text-gradient">something great.</span>
               </h2>
-              <p style={{ color: 'var(--text-secondary)', fontSize: '1.1rem', marginBottom: '3rem', maxWidth: '400px', lineHeight: 1.6 }}>
+              <p style={{ color: 'var(--text-secondary)', fontSize: '1.1rem', marginBottom: 'var(--p-margin, 3rem)', maxWidth: '400px', lineHeight: 1.6 }}>
                 Have an idea, a project, or just want to say hi? Drop us a line and we'll get back to you within 24 hours.
               </p>
 
@@ -69,10 +69,8 @@ const Contact = () => {
                     <a href="mailto:aurexgodigital@gmail.com" className="method-link">aurexgodigital@gmail.com</a>
                   </div>
                 </div>
-              </div>
 
-              <div className="contact-methods" style={{ marginTop: '0' }}>
-                <div className="method-item">
+                <div className="method-item" style={{ marginBottom: 0 }}>
                   <div className="method-icon" style={{ background: 'rgba(225, 48, 108, 0.12)', color: '#e1306c' }}>
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
@@ -317,12 +315,24 @@ const Contact = () => {
           @media (max-width: 968px) {
             .contact-wrapper {
               grid-template-columns: 1fr;
+              border-radius: 24px;
+              --p-margin: 2rem;
             }
             .contact-info::after {
               display: none;
             }
-            .contact-info, .contact-form-container {
-              padding: 3rem 2rem;
+            .contact-info {
+              padding: 4rem 1.5rem 2rem 1.5rem;
+            }
+            .contact-form-container {
+              padding: 2rem 1.5rem 4rem 1.5rem;
+            }
+            .contact-info h2 {
+              font-size: 2.5rem !important;
+              line-height: 1.2 !important;
+            }
+            .clean-form {
+              gap: 2rem;
             }
           }
         `}</style>
