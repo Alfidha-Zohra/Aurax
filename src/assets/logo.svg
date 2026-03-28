@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="aurexGrad" x1="30" y1="30" x2="170" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00C2FF"/>
+      <stop offset="50%" stop-color="#4B6EFF"/>
+      <stop offset="100%" stop-color="#8B2FC9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main "A" shape -->
+  <path
+    d="M100 28 L158 145 H138 L122 112 H78 L62 145 H42 L100 28Z"
+    stroke="url(#aurexGrad)"
+    stroke-width="10"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+    fill="none"
+  />
+  <!-- Crossbar of A -->
+  <line
+    x1="83" y1="105"
+    x2="117" y2="105"
+    stroke="url(#aurexGrad)"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+
+  <!-- Left angle bracket / slash decoration -->
+  <polyline
+    points="56,90 38,105 56,120"
+    stroke="url(#aurexGrad)"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  />
+
+  <!-- Cursor / arrow icon (bottom right) -->
+  <path
+    d="M128 128 L128 168 L142 154 L154 172 L162 166 L150 148 L166 142 Z"
+    stroke="url(#aurexGrad)"
+    stroke-width="9"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+    fill="none"
+  />
+</svg>
